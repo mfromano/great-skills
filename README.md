@@ -41,6 +41,8 @@ These ones I made myself. With my own hands. Like a craft.
 | `obsidian` | > | — |
 | `pydicom` | Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. Use this skill when rea... | K-Dense Inc. |
 | `seaborn` | Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and cat... | K-Dense Inc. |
+| `superwhisper-meetings` | Answer questions about the user's Superwhisper meetings — find meetings, summarize, extract decisions and action item... | — |
+| `zotero-cli` | Read and write a Zotero library from the shell with the `zotero-cli` command - search papers by keyword or meaning, r... | — |
 
 ---
 
@@ -62,6 +64,7 @@ These came from other places. Like when you find a really good mix tape that isn
 | `llm-wiki` | > | — |
 | `memory-bridge` | > | — |
 | `obsidian-layout-adjustment` | > | — |
+| `obsidian-rag` | > | — |
 | `openclaw-history-ingest` | > | — |
 | `pi-history-ingest` | > | — |
 | `python-data-wrangling` | Use when writing, reviewing, or editing any Python code in this project. Covers style, ETL pipelines, data extraction... | — |
